@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.gold-glow-btn {
+  box-shadow: 0 0 18px 4px rgba(45, 212, 191, 0.45), 0 0 40px 8px rgba(45, 212, 191, 0.18) !important;
+  transition: box-shadow 0.3s ease, transform 0.2s ease !important;
+}
